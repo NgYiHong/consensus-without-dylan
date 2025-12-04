@@ -10,7 +10,7 @@ export default function JoinLobbyScreen({ navigation }) {
 
     const handleJoin = () => {
         // TODO: Implement join lobby logic
-        navigation.navigate('Swiping');
+        navigation.navigate('Lobby');
     };
 
     return (

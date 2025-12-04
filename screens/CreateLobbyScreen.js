@@ -11,7 +11,7 @@ export default function CreateLobbyScreen({ navigation }) {
     const [radius, setRadius] = useState(2.5);
 
     const handleContinue = () => {
-        navigation.navigate('Swiping');
+        navigation.navigate('Lobby');
     };
 
     return (
